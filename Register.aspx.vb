@@ -140,7 +140,60 @@
         Return 0
 
     End Function
+    Private Sub UpdateReview()
 
+        Dim workshopTotal As Decimal = CalculateWorkshopTotal()
+        Dim servicesTotal As Decimal = CalculateServicesTotal()
+
+        Dim discount As Decimal =
+        CalculateDiscount(workshopTotal)
+
+        Dim finalAmount As Decimal =
+        CalculateFinalAmount(workshopTotal, servicesTotal, discount)
+
+        lblReviewName.Text = "Student Name: " & txtStudentName.Text
+        lblReviewID.Text = "University ID: " & txtUniversityID.Text
+        lblReviewEmail.Text = "Email: " & txtEmail.Text
+        lblReviewFaculty.Text = "Faculty: " & ddlFaculty.SelectedItem.Text
+        lblReviewYear.Text = "Study Year: " & rblStudyYear.SelectedItem.Text
+
+        lblReviewWorkshops.Text = GetSelectedItems(cblWorkshops)
+        lblReviewWorkshopTotal.Text =
+        "Workshop Total: " & workshopTotal.ToString("0.00") & " JOD"
+
+        lblReviewServices.Text = GetSelectedItems(cblServices)
+        lblReviewServicesTotal.Text =
+        "Services Total: " & servicesTotal.ToString("0.00") & " JOD"
+
+        lblReviewRegistrationType.Text =
+        "Registration Type: " & ddlRegistrationType.SelectedItem.Text
+
+        lblReviewDiscount.Text =
+        "Discount: " & discount.ToString("0.00") & " JOD"
+
+        lblReviewFinalAmount.Text =
+        "Final Amount: " & finalAmount.ToString("0.00") & " JOD"
+
+    End Sub
+
+
+    Private Function GetSelectedItems(list As CheckBoxList) As String
+
+        Dim selected As New List(Of String)
+
+        For Each item As ListItem In list.Items
+            If item.Selected Then
+                selected.Add(item.Text.Trim() & " - " & item.Value & " JOD")
+            End If
+        Next
+
+        If selected.Count = 0 Then
+            Return "None selected."
+        End If
+
+        Return String.Join("<br />", selected)
+
+    End Function
     Private Function CalculateFinalAmount(
     workshopTotal As Decimal,
     servicesTotal As Decimal,
@@ -150,4 +203,15 @@
         Return workshopTotal + servicesTotal - discount
 
     End Function
+
+    Protected Sub Wizard1_ActiveStepChanged(
+    sender As Object,
+    e As EventArgs
+) Handles Wizard1.ActiveStepChanged
+
+        If Wizard1.ActiveStepIndex = 3 Then
+            UpdateReview()
+        End If
+
+    End Sub
 End Class
