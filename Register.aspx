@@ -14,13 +14,27 @@
             height: 48px;
             width: 122px;
         }
+        .auto-style5 {
+            font-size: xx-large;
+            font-family: "Yu Gothic UI Semibold";
+            font-weight: bold;
+        }
+        .auto-style6 {
+            font-family: "Yu Gothic UI Semibold";
+            font-weight: bold;
+            font-size: xx-large;
+            border-left-color: #A0A0A0;
+            border-right-color: #C0C0C0;
+            border-top-color: #A0A0A0;
+            border-bottom-color: #C0C0C0;
+        }
     </style>
 </asp:Content>
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
-    <asp:Wizard ID="Wizard1" runat="server" ActiveStepIndex="3" DisplaySideBar="False" Width="565px">
+    <asp:Wizard ID="Wizard1" runat="server" ActiveStepIndex="0" DisplaySideBar="False" Width="565px">
         <WizardSteps>
             <asp:WizardStep runat="server" title="Student Information">
-                Student Information<br />
+                <span class="auto-style5">Student Information</span><br class="auto-style5" />
                 <table class="auto-style1">
                     <tr>
                         <td class="auto-style3">Student Name:</td>
@@ -101,7 +115,7 @@
                 <asp:Label ID="lblSelectedServices" runat="server" Text="No services selected."></asp:Label>
             </asp:WizardStep>
             <asp:WizardStep runat="server" Title="Seldction Review and Csot calculator">
-                Registration Review<br />
+                <span class="auto-style6">Registration Review</span><br />
                 <asp:Label ID="lblReviewName" runat="server" Text="Label"></asp:Label>
                 <asp:Label ID="lblReviewID" runat="server" Text="Label"></asp:Label>
                 <asp:Label ID="lblReviewEmail" runat="server" Text="Label"></asp:Label>

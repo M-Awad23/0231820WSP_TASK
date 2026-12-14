@@ -5,7 +5,34 @@
 
     End Sub
 
-    Protected Sub Wizard1_FinishButtonClick(sender As Object, e As WizardNavigationEventArgs) Handles Wizard1.FinishButtonClick
+    Protected Sub Wizard1_FinishButtonClick(
+    sender As Object,
+    e As WizardNavigationEventArgs
+) Handles Wizard1.FinishButtonClick
+
+        Dim workshopTotal As Decimal = CalculateWorkshopTotal()
+        Dim servicesTotal As Decimal = CalculateServicesTotal()
+        Dim discount As Decimal = CalculateDiscount(workshopTotal)
+        Dim finalAmount As Decimal =
+        CalculateFinalAmount(workshopTotal, servicesTotal, discount)
+
+        Session("StudentName") = txtStudentName.Text
+        Session("UniversityID") = txtUniversityID.Text
+        Session("Email") = txtEmail.Text
+        Session("Faculty") = ddlFaculty.SelectedItem.Text
+        Session("StudyYear") = rblStudyYear.SelectedItem.Text
+
+        Session("Workshops") = GetSelectedItems(cblWorkshops)
+        Session("WorkshopTotal") = workshopTotal
+
+        Session("Services") = GetSelectedItems(cblServices)
+        Session("ServicesTotal") = servicesTotal
+
+        Session("RegistrationType") = ddlRegistrationType.SelectedItem.Text
+        Session("Discount") = discount
+        Session("FinalAmount") = finalAmount
+
+        Response.Redirect("Summary.aspx")
 
     End Sub
 
