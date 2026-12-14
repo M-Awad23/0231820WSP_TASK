@@ -14,6 +14,15 @@ Option Explicit On
 Partial Public Class Register
 
     '''<summary>
+    '''cblServices control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents cblServices As Global.System.Web.UI.WebControls.CheckBoxList
+
+    '''<summary>
     '''Wizard1 control.
     '''</summary>
     '''<remarks>
@@ -174,4 +183,31 @@ Partial Public Class Register
     '''To modify move field declaration from designer file to code-behind file.
     '''</remarks>
     Protected WithEvents lblWorkshopTotal As Global.System.Web.UI.WebControls.Label
+
+    '''<summary>
+    '''lblSelectedServices control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents lblSelectedServices As Global.System.Web.UI.WebControls.Label
+
+    '''<summary>
+    '''lblServicesTotal control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents lblServicesTotal As Global.System.Web.UI.WebControls.Label
+
+    '''<summary>
+    '''ddlRegistrationType control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents ddlRegistrationType As Global.System.Web.UI.WebControls.DropDownList
 End Class

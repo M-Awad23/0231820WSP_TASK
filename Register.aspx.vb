@@ -61,4 +61,43 @@
         End If
 
     End Sub
+
+    Protected Sub cblServices_SelectedIndexChanged(
+    sender As Object,
+    e As EventArgs
+) Handles cblServices.SelectedIndexChanged
+
+        UpdateServiceSelection()
+
+    End Sub
+
+    Private Sub UpdateServiceSelection()
+
+        Dim total As Integer = 0
+        Dim selected As New List(Of String)
+
+        For Each item As ListItem In cblServices.Items
+
+            If item.Selected Then
+
+                Dim price As Integer = Convert.ToInt32(item.Value)
+
+                total += price
+
+                selected.Add(item.Text.Trim())
+
+            End If
+
+        Next
+
+        lblServicesTotal.Text = "Services Total: " & total & " JOD"
+
+        If selected.Count > 0 Then
+            lblSelectedServices.Text =
+            String.Join("<br />", selected)
+        Else
+            lblSelectedServices.Text = "No services selected."
+        End If
+
+    End Sub
 End Class

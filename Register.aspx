@@ -17,7 +17,13 @@
     </style>
 </asp:Content>
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
-    <asp:Wizard ID="Wizard1" runat="server" ActiveStepIndex="1" DisplaySideBar="False" Width="565px">
+    <asp:CheckBoxList ID="cblServices" runat="server" AutoPostBack="True">
+        <asp:ListItem Value="5">Printed Training Materials (5 JOD)</asp:ListItem>
+        <asp:ListItem Value="7">Lunch Package (7 JOD)</asp:ListItem>
+        <asp:ListItem Value="3">Certificate Printing (3 JOD)</asp:ListItem>
+        <asp:ListItem Value="4">Transportation (4 JOD)</asp:ListItem>
+    </asp:CheckBoxList>
+    <asp:Wizard ID="Wizard1" runat="server" ActiveStepIndex="2" DisplaySideBar="False" Width="565px">
         <WizardSteps>
             <asp:WizardStep runat="server" title="Student Information">
                 Student Information<br />
@@ -87,6 +93,12 @@
                 <asp:Label ID="lblWorkshopTotal" runat="server" Text="Workshop Total: 0 JOD"></asp:Label>
             </asp:WizardStep>
             <asp:WizardStep runat="server" Title="Additional Services">
+                <asp:Label ID="lblSelectedServices" runat="server" Text="No services selected."></asp:Label>
+                <asp:Label ID="lblServicesTotal" runat="server" Text="Services Total: 0 JOD"></asp:Label>
+                <asp:DropDownList ID="ddlRegistrationType" runat="server">
+                    <asp:ListItem Value="Regular">Regular Registration</asp:ListItem>
+                    <asp:ListItem Value="Early">Early Registration (10% discount)</asp:ListItem>
+                </asp:DropDownList>
             </asp:WizardStep>
             <asp:WizardStep runat="server" Title="Seldction Review and Csot calculator">
             </asp:WizardStep>
