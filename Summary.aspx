@@ -1,9 +1,7 @@
-﻿<%@ Page Title="" Language="vb" AutoEventWireup="false" MasterPageFile="~/Site1.Master" CodeBehind="Summary.aspx.vb" Inherits="_0231820WSP_TASK.Summary" %>
+﻿<%@ Page Title="Summary" Language="vb" AutoEventWireup="false" MasterPageFile="~/Site1.Master" CodeBehind="Summary.aspx.vb" Inherits="_0231820WSP_TASK.Summary" %>
 <asp:Content ID="Content1" ContentPlaceHolderID="head" runat="server">
 </asp:Content>
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
-    <p>
-        <span><strong style="font-size: xx-large; font-family: 'Yu Gothic UI Semibold'">Registration Completed Successfully!</strong></span></p>
     
 <h2>Registration Confirmation</h2>
 <p>

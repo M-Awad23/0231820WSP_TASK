@@ -318,4 +318,13 @@ Partial Public Class Register
     '''To modify move field declaration from designer file to code-behind file.
     '''</remarks>
     Protected WithEvents lblReviewFinalAmount As Global.System.Web.UI.WebControls.Label
+
+    '''<summary>
+    '''vsRegistration control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents vsRegistration As Global.System.Web.UI.WebControls.ValidationSummary
 End Class

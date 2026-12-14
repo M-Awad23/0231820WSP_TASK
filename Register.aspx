@@ -1,4 +1,4 @@
-﻿<%@ Page Title="" Language="vb" AutoEventWireup="false" MasterPageFile="~/Site1.Master" CodeBehind="Register.aspx.vb" Inherits="_0231820WSP_TASK.Register" %>
+﻿<%@ Page Title="Register" Language="vb" AutoEventWireup="false" MasterPageFile="~/Site1.Master" CodeBehind="Register.aspx.vb" Inherits="_0231820WSP_TASK.Register" %>
 <asp:Content ID="Content1" ContentPlaceHolderID="head" runat="server">
     <style type="text/css">
         .auto-style1 {
@@ -45,11 +45,23 @@
     </style>
 </asp:Content>
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
-    <asp:Wizard ID="Wizard1" runat="server" ActiveStepIndex="0" DisplaySideBar="False" Width="750px" BackColor="#E6E2D8" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" Font-Names="Verdana" Font-Size="0.8em">
+    
+    <asp:Wizard ID="Wizard1" runat="server" ActiveStepIndex="0" DisplaySideBar="False" Width="897px" BackColor="#E6E2D8" BorderColor="#999999" BorderStyle="Solid" BorderWidth="1px" Font-Names="Verdana" Font-Size="0.8em">
+        <FinishNavigationTemplate>
+            <asp:Button ID="FinishPreviousButton" runat="server" BackColor="White" BorderColor="#C5BBAF" BorderStyle="Solid" BorderWidth="1px" CausesValidation="False" CommandName="MovePrevious" Font-Names="Verdana" Font-Size="0.8em" ForeColor="#1C5E55" Text="Previous" />
+            <asp:Button ID="FinishButton" runat="server" BackColor="White" BorderColor="#C5BBAF" BorderStyle="Solid" BorderWidth="1px" CommandName="MoveComplete" Font-Names="Verdana" Font-Size="0.8em" ForeColor="#1C5E55" Text="Finish" />
+        </FinishNavigationTemplate>
         <HeaderStyle BackColor="#666666" BorderColor="#E6E2D8" BorderStyle="Solid" BorderWidth="2px" Font-Bold="True" Font-Size="0.9em" ForeColor="White" HorizontalAlign="Center" />
         <NavigationButtonStyle BackColor="White" BorderColor="#C5BBAF" BorderStyle="Solid" BorderWidth="1px" Font-Names="Verdana" Font-Size="0.8em" ForeColor="#1C5E55" />
         <SideBarButtonStyle ForeColor="White" />
         <SideBarStyle BackColor="#1C5E55" Font-Size="0.9em" VerticalAlign="Top" />
+        <StartNavigationTemplate>
+            <asp:Button ID="StartNextButton" runat="server" BackColor="White" BorderColor="#C5BBAF" BorderStyle="Solid" BorderWidth="1px" CommandName="MoveNext" Font-Names="Verdana" Font-Size="0.8em" ForeColor="#1C5E55" Text="Next" />
+        </StartNavigationTemplate>
+        <StepNavigationTemplate>
+            <asp:Button ID="StepPreviousButton" runat="server" BackColor="White" BorderColor="#C5BBAF" BorderStyle="Solid" BorderWidth="1px" CausesValidation="False" CommandName="MovePrevious" Font-Names="Verdana" Font-Size="0.8em" ForeColor="#1C5E55" Text="Previous" />
+            <asp:Button ID="StepNextButton" runat="server" BackColor="White" BorderColor="#C5BBAF" BorderStyle="Solid" BorderWidth="1px" CommandName="MoveNext" Font-Names="Verdana" Font-Size="0.8em" ForeColor="#1C5E55" Text="Next" />
+        </StepNavigationTemplate>
         <StepStyle BackColor="#F7F6F3" BorderColor="#E6E2D8" BorderStyle="Solid" BorderWidth="2px" />
         <WizardSteps>
             <asp:WizardStep runat="server" title="Student Information">
@@ -58,31 +70,31 @@
                     <tr>
                         <td class="auto-style3">Student Name:</td>
                         <td>
-                            <asp:RequiredFieldValidator ID="rfvStudentName" runat="server" ControlToValidate="txtStudentName" Display="Dynamic" ErrorMessage="Student name is required." style="color: #FF0000">*</asp:RequiredFieldValidator>
+                            <asp:RequiredFieldValidator ID="rfvStudentName" runat="server" ControlToValidate="txtStudentName" Display="Dynamic" ErrorMessage="Student name is required." style="color: #FF0000" ValidationGroup="RegGroup">*</asp:RequiredFieldValidator>
                             <asp:TextBox ID="txtStudentName" runat="server"></asp:TextBox>
-                            <asp:RegularExpressionValidator ID="revStudentName" runat="server" ControlToValidate="txtStudentName" Display="Dynamic" ErrorMessage="Student name must contain letters only." ValidationExpression="^[A-Za-z ]+$" style="color: #FF0000">Invalid name</asp:RegularExpressionValidator>
+                            <asp:RegularExpressionValidator ID="revStudentName" runat="server" ControlToValidate="txtStudentName" Display="Dynamic" ErrorMessage="Student name must contain letters only." ValidationExpression="^[A-Za-z ]+$" style="color: #FF0000" ValidationGroup="RegGroup">Invalid name</asp:RegularExpressionValidator>
                         </td>
                     </tr>
                     <tr>
                         <td class="auto-style4">University ID:</td>
                         <td class="auto-style2">
-                            <asp:RequiredFieldValidator ID="rfvUniversityID" runat="server" ControlToValidate="txtUniversityID" ErrorMessage="University ID is required." style="color: #FF0000">*</asp:RequiredFieldValidator>
+                            <asp:RequiredFieldValidator ID="rfvUniversityID" runat="server" ControlToValidate="txtUniversityID" ErrorMessage="University ID is required." style="color: #FF0000" ValidationGroup="RegGroup">*</asp:RequiredFieldValidator>
                             <asp:TextBox ID="txtUniversityID" runat="server"></asp:TextBox>
-                            <asp:RegularExpressionValidator ID="revUniversityID" runat="server" ControlToValidate="txtUniversityID" ErrorMessage="University ID must contain exactly 8 digits." ValidationExpression="^\d{8}$" style="color: #FF0000">Invalid ID</asp:RegularExpressionValidator>
+                            <asp:RegularExpressionValidator ID="revUniversityID" runat="server" ControlToValidate="txtUniversityID" ErrorMessage="University ID must contain exactly 8 digits." ValidationExpression="^\d{8}$" style="color: #FF0000" ValidationGroup="RegGroup">Invalid ID</asp:RegularExpressionValidator>
                         </td>
                     </tr>
                     <tr>
                         <td class="auto-style3">Email Address:</td>
                         <td>
-                            <asp:RequiredFieldValidator ID="rfvEmail" runat="server" ControlToValidate="txtEmail" ErrorMessage="Email address is required." style="color: #FF0000">*</asp:RequiredFieldValidator>
+                            <asp:RequiredFieldValidator ID="rfvEmail" runat="server" ControlToValidate="txtEmail" ErrorMessage="Email address is required." style="color: #FF0000" ValidationGroup="RegGroup">*</asp:RequiredFieldValidator>
                             <asp:TextBox ID="txtEmail" runat="server"></asp:TextBox>
-                            <asp:RegularExpressionValidator ID="revEmail" runat="server" ControlToValidate="txtEmail" ErrorMessage="Enter a valid email address." ValidationExpression="\w+([-+.']\w+)*@\w+([-.]\w+)*\.\w+([-.]\w+)*" Display="Dynamic" style="color: #FF0000">Invalid email</asp:RegularExpressionValidator>
+                            <asp:RegularExpressionValidator ID="revEmail" runat="server" ControlToValidate="txtEmail" ErrorMessage="Enter a valid email address." ValidationExpression="\w+([-+.']\w+)*@\w+([-.]\w+)*\.\w+([-.]\w+)*" Display="Dynamic" style="color: #FF0000" ValidationGroup="RegGroup">Invalid email</asp:RegularExpressionValidator>
                         </td>
                     </tr>
                     <tr>
                         <td class="auto-style3">Faculty:</td>
                         <td>
-                            <asp:RequiredFieldValidator ID="rfvFaculty" runat="server" ControlToValidate="ddlFaculty" ErrorMessage="Please select a faculty." InitialValue="&quot;&quot;" style="color: #FF0000">*</asp:RequiredFieldValidator>
+                            <asp:RequiredFieldValidator ID="rfvFaculty" runat="server" ControlToValidate="ddlFaculty" ErrorMessage="Please select a faculty." InitialValue="&quot;&quot;" style="color: #FF0000" ValidationGroup="RegGroup">*</asp:RequiredFieldValidator>
                             <asp:DropDownList ID="ddlFaculty" runat="server">
                                 <asp:ListItem Value="&quot;&quot;">Select Faculty</asp:ListItem>
                                 <asp:ListItem>IT</asp:ListItem>
@@ -95,7 +107,7 @@
                     <tr>
                         <td class="auto-style3">Study Year:</td>
                         <td>
-                            <asp:RequiredFieldValidator ID="rfvStudyYear" runat="server" ControlToValidate="rblStudyYear" ErrorMessage="Please select your study year." style="color: #FF0000">*</asp:RequiredFieldValidator>
+                            <asp:RequiredFieldValidator ID="rfvStudyYear" runat="server" ControlToValidate="rblStudyYear" ErrorMessage="Please select your study year." style="color: #FF0000" ValidationGroup="RegGroup">*</asp:RequiredFieldValidator>
                             <asp:RadioButtonList ID="rblStudyYear" runat="server" RepeatDirection="Horizontal">
                                 <asp:ListItem Value="1">First</asp:ListItem>
                                 <asp:ListItem Value="2">Second</asp:ListItem>
@@ -185,8 +197,10 @@
                 <asp:Label ID="lblReviewFinalAmount" runat="server" Text="Label" style="color: #808000; font-size: xx-large; font-weight: 700"></asp:Label>
             </asp:WizardStep>
         </WizardSteps>
+
     </asp:Wizard>
-    
+            <asp:ValidationSummary ID="vsRegistration" runat="server" ForeColor="Red" HeaderText="Please fix the following:" ValidationGroup="RegGroup" />
+
     </div>
     </div>
 </asp:Content>
