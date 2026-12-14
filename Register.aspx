@@ -56,11 +56,11 @@
         <SideBarButtonStyle ForeColor="White" />
         <SideBarStyle BackColor="#1C5E55" Font-Size="0.9em" VerticalAlign="Top" />
         <StartNavigationTemplate>
-            <asp:Button ID="StartNextButton" runat="server" BackColor="White" BorderColor="#C5BBAF" BorderStyle="Solid" BorderWidth="1px" CommandName="MoveNext" Font-Names="Verdana" Font-Size="0.8em" ForeColor="#1C5E55" Text="Next" />
+            <asp:Button ID="StartNextButton" runat="server" BackColor="White" BorderColor="#C5BBAF" BorderStyle="Solid" BorderWidth="1px" CommandName="MoveNext" Font-Names="Verdana" Font-Size="0.8em" ForeColor="#1C5E55" Text="Next" ValidationGroup="RegGroup" />
         </StartNavigationTemplate>
         <StepNavigationTemplate>
             <asp:Button ID="StepPreviousButton" runat="server" BackColor="White" BorderColor="#C5BBAF" BorderStyle="Solid" BorderWidth="1px" CausesValidation="False" CommandName="MovePrevious" Font-Names="Verdana" Font-Size="0.8em" ForeColor="#1C5E55" Text="Previous" />
-            <asp:Button ID="StepNextButton" runat="server" BackColor="White" BorderColor="#C5BBAF" BorderStyle="Solid" BorderWidth="1px" CommandName="MoveNext" Font-Names="Verdana" Font-Size="0.8em" ForeColor="#1C5E55" Text="Next" />
+            <asp:Button ID="StepNextButton" runat="server" BackColor="White" BorderColor="#C5BBAF" BorderStyle="Solid" BorderWidth="1px" CommandName="MoveNext" Font-Names="Verdana" Font-Size="0.8em" ForeColor="#1C5E55" Text="Next" ValidationGroup="RegGroup" />
         </StepNavigationTemplate>
         <StepStyle BackColor="#F7F6F3" BorderColor="#E6E2D8" BorderStyle="Solid" BorderWidth="2px" />
         <WizardSteps>
@@ -119,7 +119,7 @@
                 </table>
             </asp:WizardStep>
             <asp:WizardStep runat="server" title="Workshop Selection">
-                <span class="auto-style7"><b>Select Workshops<br /> </b></span>
+                <span class="auto-style7"><b>Select Workshops<br /></b></span>
                 <asp:CheckBoxList ID="cblWorkshops" runat="server" Height="174px" Width="305px" AutoPostBack="True" style="border: 1px solid #C5BBAF; padding: 1px 4px">
                     <asp:ListItem Value="15">Web Development ( 15 JDs)</asp:ListItem>
                     <asp:ListItem Value="12">Database Systems ( 12 JDs )</asp:ListItem>
@@ -131,7 +131,7 @@
                 <asp:Label ID="lblSelectedWorkshops" runat="server" Text="No workshops selected."></asp:Label>
                 <br />
                 <br />
-                <asp:CustomValidator ID="cvWorkshops" runat="server" Display="Dynamic" ErrorMessage="Please select at least one workshop." ValidateEmptyText="True" style="color: #CC0000; text-transform: uppercase; font-weight: 700">Please select at least one workshop.</asp:CustomValidator>
+                <asp:CustomValidator ID="cvWorkshops" runat="server" Display="Dynamic" ErrorMessage="Please select at least one workshop." ValidateEmptyText="True" style="color: #CC0000; text-transform: uppercase; font-weight: 700" ValidationGroup="RegGroup">Please select at least one workshop.</asp:CustomValidator>
                 <br />
                 <br />
                 <asp:Label ID="lblWorkshopTotal" runat="server" Text="Workshop Total: 0 JOD" style="font-weight: 700; font-size: large; border-style: double; border-width: 3px; padding: 1px 4px"></asp:Label>
@@ -157,8 +157,7 @@
                 <asp:Label ID="lblServicesTotal" runat="server" Text="Services Total: 0 JOD" style="font-size: large; font-weight: 700; border-style: double; border-width: 3px; padding: 1px 4px"></asp:Label>
             </asp:WizardStep>
             <asp:WizardStep runat="server" Title="Seldction Review and Csot calculator">
-                <span class="auto-style6">Registration Review</span><br />
-                <span class="auto-style9">Student Details</span><br />
+                <span class="auto-style6">Registration Review</span><br /><span class="auto-style9">Student Details</span><br />
                 <asp:Label ID="lblReviewName" runat="server" Text="Label"></asp:Label>
                 <br />
                 <br />
@@ -181,7 +180,7 @@
                 <asp:Label ID="lblReviewWorkshopTotal" runat="server" Text="Label" style="font-weight: 700"></asp:Label>
                 <br />
                 <br />
-                <span class="auto-style10">Selected Services</span><br />
+                <span class="auto-style9">Selected Services</span><br />
                 <asp:Label ID="lblReviewServices" runat="server" Text="Label"></asp:Label>
                 <br />
                 <br />

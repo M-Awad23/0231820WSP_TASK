@@ -205,21 +205,12 @@
 
 
     Private Function GetSelectedItems(list As CheckBoxList) As String
-
         Dim selected As New List(Of String)
-
         For Each item As ListItem In list.Items
-            If item.Selected Then
-                selected.Add(item.Text.Trim() & " - " & item.Value & " JOD")
-            End If
+            If item.Selected Then selected.Add(item.Text.Trim())
         Next
-
-        If selected.Count = 0 Then
-            Return "None selected."
-        End If
-
+        If selected.Count = 0 Then Return "None selected."
         Return String.Join("<br />", selected)
-
     End Function
     Private Function CalculateFinalAmount(
     workshopTotal As Decimal,
@@ -248,5 +239,9 @@
 
     Protected Sub rblStudyYear_SelectedIndexChanged(sender As Object, e As EventArgs) Handles rblStudyYear.SelectedIndexChanged
 
+    End Sub
+
+    Protected Sub Wizard1_NextButtonClick(sender As Object, e As WizardNavigationEventArgs) Handles Wizard1.NextButtonClick
+        If Not Page.IsValid Then e.Cancel = True
     End Sub
 End Class

@@ -2,12 +2,11 @@
 <asp:Content ID="Content1" ContentPlaceHolderID="head" runat="server">
 </asp:Content>
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
-    
 <h2>Registration Confirmation</h2>
 <p>
     <asp:Label ID="lblConfirmation" runat="server" />
 </p>
-
+<asp:Panel ID="pnlDetails" runat="server">
 <h3>Student Information</h3>
 <table>
     <tr><td>Student Name:</td><td><asp:Label ID="lblSummaryName" runat="server" /></td></tr>
