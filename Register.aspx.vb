@@ -100,4 +100,54 @@
         End If
 
     End Sub
+
+    Private Function CalculateWorkshopTotal() As Decimal
+
+        Dim total As Decimal = 0
+
+        For Each item As ListItem In cblWorkshops.Items
+            If item.Selected Then
+                total += Convert.ToDecimal(item.Value)
+            End If
+        Next
+
+        Return total
+
+    End Function
+
+
+    Private Function CalculateServicesTotal() As Decimal
+
+        Dim total As Decimal = 0
+
+        For Each item As ListItem In cblServices.Items
+            If item.Selected Then
+                total += Convert.ToDecimal(item.Value)
+            End If
+        Next
+
+        Return total
+
+    End Function
+
+
+    Private Function CalculateDiscount(workshopTotal As Decimal) As Decimal
+
+        If ddlRegistrationType.SelectedValue = "Early" Then
+            Return workshopTotal * 0.1D
+        End If
+
+        Return 0
+
+    End Function
+
+    Private Function CalculateFinalAmount(
+    workshopTotal As Decimal,
+    servicesTotal As Decimal,
+    discount As Decimal
+) As Decimal
+
+        Return workshopTotal + servicesTotal - discount
+
+    End Function
 End Class

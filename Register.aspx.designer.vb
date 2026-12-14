@@ -14,15 +14,6 @@ Option Explicit On
 Partial Public Class Register
 
     '''<summary>
-    '''cblServices control.
-    '''</summary>
-    '''<remarks>
-    '''Auto-generated field.
-    '''To modify move field declaration from designer file to code-behind file.
-    '''</remarks>
-    Protected WithEvents cblServices As Global.System.Web.UI.WebControls.CheckBoxList
-
-    '''<summary>
     '''Wizard1 control.
     '''</summary>
     '''<remarks>
@@ -185,13 +176,13 @@ Partial Public Class Register
     Protected WithEvents lblWorkshopTotal As Global.System.Web.UI.WebControls.Label
 
     '''<summary>
-    '''lblSelectedServices control.
+    '''cblServices control.
     '''</summary>
     '''<remarks>
     '''Auto-generated field.
     '''To modify move field declaration from designer file to code-behind file.
     '''</remarks>
-    Protected WithEvents lblSelectedServices As Global.System.Web.UI.WebControls.Label
+    Protected WithEvents cblServices As Global.System.Web.UI.WebControls.CheckBoxList
 
     '''<summary>
     '''lblServicesTotal control.
@@ -210,4 +201,121 @@ Partial Public Class Register
     '''To modify move field declaration from designer file to code-behind file.
     '''</remarks>
     Protected WithEvents ddlRegistrationType As Global.System.Web.UI.WebControls.DropDownList
+
+    '''<summary>
+    '''lblSelectedServices control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents lblSelectedServices As Global.System.Web.UI.WebControls.Label
+
+    '''<summary>
+    '''lblReviewName control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents lblReviewName As Global.System.Web.UI.WebControls.Label
+
+    '''<summary>
+    '''lblReviewID control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents lblReviewID As Global.System.Web.UI.WebControls.Label
+
+    '''<summary>
+    '''lblReviewEmail control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents lblReviewEmail As Global.System.Web.UI.WebControls.Label
+
+    '''<summary>
+    '''lblReviewFaculty control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents lblReviewFaculty As Global.System.Web.UI.WebControls.Label
+
+    '''<summary>
+    '''lblReviewYear control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents lblReviewYear As Global.System.Web.UI.WebControls.Label
+
+    '''<summary>
+    '''lblReviewWorkshops control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents lblReviewWorkshops As Global.System.Web.UI.WebControls.Label
+
+    '''<summary>
+    '''lblReviewWorkshopTotal control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents lblReviewWorkshopTotal As Global.System.Web.UI.WebControls.Label
+
+    '''<summary>
+    '''lblReviewServices control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents lblReviewServices As Global.System.Web.UI.WebControls.Label
+
+    '''<summary>
+    '''lblReviewServicesTotal control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents lblReviewServicesTotal As Global.System.Web.UI.WebControls.Label
+
+    '''<summary>
+    '''lblReviewRegistrationType control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents lblReviewRegistrationType As Global.System.Web.UI.WebControls.Label
+
+    '''<summary>
+    '''lblReviewDiscount control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents lblReviewDiscount As Global.System.Web.UI.WebControls.Label
+
+    '''<summary>
+    '''lblReviewFinalAmount control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents lblReviewFinalAmount As Global.System.Web.UI.WebControls.Label
 End Class
