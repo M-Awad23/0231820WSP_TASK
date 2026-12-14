@@ -23,6 +23,15 @@ Partial Public Class Summary
     Protected WithEvents lblConfirmation As Global.System.Web.UI.WebControls.Label
 
     '''<summary>
+    '''pnlDetails control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents pnlDetails As Global.System.Web.UI.WebControls.Panel
+
+    '''<summary>
     '''lblSummaryName control.
     '''</summary>
     '''<remarks>
