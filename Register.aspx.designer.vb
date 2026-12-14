@@ -23,15 +23,6 @@ Partial Public Class Register
     Protected WithEvents Wizard1 As Global.System.Web.UI.WebControls.Wizard
 
     '''<summary>
-    '''revStudentName control.
-    '''</summary>
-    '''<remarks>
-    '''Auto-generated field.
-    '''To modify move field declaration from designer file to code-behind file.
-    '''</remarks>
-    Protected WithEvents revStudentName As Global.System.Web.UI.WebControls.RegularExpressionValidator
-
-    '''<summary>
     '''rfvStudentName control.
     '''</summary>
     '''<remarks>
@@ -50,13 +41,13 @@ Partial Public Class Register
     Protected WithEvents txtStudentName As Global.System.Web.UI.WebControls.TextBox
 
     '''<summary>
-    '''revUniversityID control.
+    '''revStudentName control.
     '''</summary>
     '''<remarks>
     '''Auto-generated field.
     '''To modify move field declaration from designer file to code-behind file.
     '''</remarks>
-    Protected WithEvents revUniversityID As Global.System.Web.UI.WebControls.RegularExpressionValidator
+    Protected WithEvents revStudentName As Global.System.Web.UI.WebControls.RegularExpressionValidator
 
     '''<summary>
     '''rfvUniversityID control.
@@ -77,13 +68,13 @@ Partial Public Class Register
     Protected WithEvents txtUniversityID As Global.System.Web.UI.WebControls.TextBox
 
     '''<summary>
-    '''revEmail control.
+    '''revUniversityID control.
     '''</summary>
     '''<remarks>
     '''Auto-generated field.
     '''To modify move field declaration from designer file to code-behind file.
     '''</remarks>
-    Protected WithEvents revEmail As Global.System.Web.UI.WebControls.RegularExpressionValidator
+    Protected WithEvents revUniversityID As Global.System.Web.UI.WebControls.RegularExpressionValidator
 
     '''<summary>
     '''rfvEmail control.
@@ -102,6 +93,15 @@ Partial Public Class Register
     '''To modify move field declaration from designer file to code-behind file.
     '''</remarks>
     Protected WithEvents txtEmail As Global.System.Web.UI.WebControls.TextBox
+
+    '''<summary>
+    '''revEmail control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents revEmail As Global.System.Web.UI.WebControls.RegularExpressionValidator
 
     '''<summary>
     '''rfvFaculty control.
@@ -149,15 +149,6 @@ Partial Public Class Register
     Protected WithEvents cblWorkshops As Global.System.Web.UI.WebControls.CheckBoxList
 
     '''<summary>
-    '''cvWorkshops control.
-    '''</summary>
-    '''<remarks>
-    '''Auto-generated field.
-    '''To modify move field declaration from designer file to code-behind file.
-    '''</remarks>
-    Protected WithEvents cvWorkshops As Global.System.Web.UI.WebControls.CustomValidator
-
-    '''<summary>
     '''lblSelectedWorkshops control.
     '''</summary>
     '''<remarks>
@@ -165,6 +156,15 @@ Partial Public Class Register
     '''To modify move field declaration from designer file to code-behind file.
     '''</remarks>
     Protected WithEvents lblSelectedWorkshops As Global.System.Web.UI.WebControls.Label
+
+    '''<summary>
+    '''cvWorkshops control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents cvWorkshops As Global.System.Web.UI.WebControls.CustomValidator
 
     '''<summary>
     '''lblWorkshopTotal control.
@@ -185,15 +185,6 @@ Partial Public Class Register
     Protected WithEvents cblServices As Global.System.Web.UI.WebControls.CheckBoxList
 
     '''<summary>
-    '''lblServicesTotal control.
-    '''</summary>
-    '''<remarks>
-    '''Auto-generated field.
-    '''To modify move field declaration from designer file to code-behind file.
-    '''</remarks>
-    Protected WithEvents lblServicesTotal As Global.System.Web.UI.WebControls.Label
-
-    '''<summary>
     '''ddlRegistrationType control.
     '''</summary>
     '''<remarks>
@@ -210,6 +201,15 @@ Partial Public Class Register
     '''To modify move field declaration from designer file to code-behind file.
     '''</remarks>
     Protected WithEvents lblSelectedServices As Global.System.Web.UI.WebControls.Label
+
+    '''<summary>
+    '''lblServicesTotal control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents lblServicesTotal As Global.System.Web.UI.WebControls.Label
 
     '''<summary>
     '''lblReviewName control.
