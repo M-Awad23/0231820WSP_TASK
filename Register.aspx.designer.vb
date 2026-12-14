@@ -23,15 +23,6 @@ Partial Public Class Register
     Protected WithEvents Wizard1 As Global.System.Web.UI.WebControls.Wizard
 
     '''<summary>
-    '''rfvStudentName control.
-    '''</summary>
-    '''<remarks>
-    '''Auto-generated field.
-    '''To modify move field declaration from designer file to code-behind file.
-    '''</remarks>
-    Protected WithEvents rfvStudentName As Global.System.Web.UI.WebControls.RequiredFieldValidator
-
-    '''<summary>
     '''revStudentName control.
     '''</summary>
     '''<remarks>
@@ -39,6 +30,15 @@ Partial Public Class Register
     '''To modify move field declaration from designer file to code-behind file.
     '''</remarks>
     Protected WithEvents revStudentName As Global.System.Web.UI.WebControls.RegularExpressionValidator
+
+    '''<summary>
+    '''rfvStudentName control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents rfvStudentName As Global.System.Web.UI.WebControls.RequiredFieldValidator
 
     '''<summary>
     '''txtStudentName control.
@@ -50,15 +50,6 @@ Partial Public Class Register
     Protected WithEvents txtStudentName As Global.System.Web.UI.WebControls.TextBox
 
     '''<summary>
-    '''rfvUniversityID control.
-    '''</summary>
-    '''<remarks>
-    '''Auto-generated field.
-    '''To modify move field declaration from designer file to code-behind file.
-    '''</remarks>
-    Protected WithEvents rfvUniversityID As Global.System.Web.UI.WebControls.RequiredFieldValidator
-
-    '''<summary>
     '''revUniversityID control.
     '''</summary>
     '''<remarks>
@@ -66,6 +57,15 @@ Partial Public Class Register
     '''To modify move field declaration from designer file to code-behind file.
     '''</remarks>
     Protected WithEvents revUniversityID As Global.System.Web.UI.WebControls.RegularExpressionValidator
+
+    '''<summary>
+    '''rfvUniversityID control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents rfvUniversityID As Global.System.Web.UI.WebControls.RequiredFieldValidator
 
     '''<summary>
     '''txtUniversityID control.

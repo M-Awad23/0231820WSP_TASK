@@ -12,9 +12,9 @@
     <form id="form1" runat="server">
         <div>
             <header class ="site header">
-                <h1> University Technical Workshop </h1>
+                <h1 style="color: #FFFFFF; background-color: #3333FF"> University Technical Workshop </h1>
             </header>
-            <asp:Menu ID="NavigationMenu" runat="server" Orientation="Horizontal">
+            <asp:Menu ID="NavigationMenu" runat="server" Orientation="Horizontal" style="background-color: #CCCCCC">
     <Items>
         <asp:MenuItem Text="Home / Register" NavigateUrl="~/Register.aspx" />
         <asp:MenuItem Text="Registration Summary" NavigateUrl="~/Summary.aspx" />

@@ -241,4 +241,12 @@
         End If
 
     End Sub
+
+    Protected Sub ddlFaculty_SelectedIndexChanged(sender As Object, e As EventArgs) Handles ddlFaculty.SelectedIndexChanged
+
+    End Sub
+
+    Protected Sub rblStudyYear_SelectedIndexChanged(sender As Object, e As EventArgs) Handles rblStudyYear.SelectedIndexChanged
+
+    End Sub
 End Class

@@ -14,58 +14,59 @@
             height: 48px;
             width: 122px;
         }
-        .auto-style5 {
-            font-size: xx-large;
-            font-family: "Yu Gothic UI Semibold";
-            font-weight: bold;
-        }
-        .auto-style6 {
-            font-family: "Yu Gothic UI Semibold";
-            font-weight: bold;
-            font-size: xx-large;
-            border-left-color: #A0A0A0;
-            border-right-color: #C0C0C0;
-            border-top-color: #A0A0A0;
-            border-bottom-color: #C0C0C0;
-        }
+    .auto-style5 {
+        font-size: xx-large;
+        font-family: "Yu Gothic UI Semibold";
+        font-weight: bold;
+    }
+    .auto-style6 {
+        font-family: "Yu Gothic UI Semibold";
+        font-weight: bold;
+        font-size: xx-large;
+        border-left-color: #A0A0A0;
+        border-right-color: #C0C0C0;
+        border-top-color: #A0A0A0;
+        border-bottom-color: #C0C0C0;
+    }
     </style>
 </asp:Content>
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
-    <asp:Wizard ID="Wizard1" runat="server" ActiveStepIndex="0" DisplaySideBar="False" Width="565px">
+    <asp:Wizard ID="Wizard1" runat="server" ActiveStepIndex="1" DisplaySideBar="False" Width="750px" BackColor="#CCCCCC">
         <WizardSteps>
             <asp:WizardStep runat="server" title="Student Information">
                 <span class="auto-style5">Student Information</span><br class="auto-style5" />
                 <table class="auto-style1">
                     <tr>
                         <td class="auto-style3">Student Name:</td>
-                        <td>
-                            <asp:RequiredFieldValidator ID="rfvStudentName" runat="server" ControlToValidate="txtStudentName" Display="Dynamic" ErrorMessage="Student name is required.">*</asp:RequiredFieldValidator>
-                            <asp:RegularExpressionValidator ID="revStudentName" runat="server" ControlToValidate="txtStudentName" Display="Dynamic" ErrorMessage="Student name must contain letters only." ValidationExpression="^[A-Za-z ]+$">Invalid name</asp:RegularExpressionValidator>
-                            <asp:TextBox ID="txtStudentName" runat="server"></asp:TextBox>
+                        <td style="margin-left: 200px">
+                            <asp:RegularExpressionValidator ID="revStudentName" runat="server" ControlToValidate="txtStudentName" Display="Dynamic" ErrorMessage="Student name must contain letters only." ValidationExpression="^[A-Za-z ]+$" style="color: #FF0000">Invalid name</asp:RegularExpressionValidator>
+                            &nbsp;
+                            <asp:RequiredFieldValidator ID="rfvStudentName" runat="server" ControlToValidate="txtStudentName" Display="Dynamic" ErrorMessage="Student name is required." style="color: #FF0000">*</asp:RequiredFieldValidator>
+                            <asp:TextBox ID="txtStudentName" runat="server" style="z-index: 1; left: 33px; top: 2px; position: relative"></asp:TextBox>
                         </td>
                     </tr>
                     <tr>
                         <td class="auto-style4">University ID:</td>
                         <td class="auto-style2">
-                            <asp:RequiredFieldValidator ID="rfvUniversityID" runat="server" ControlToValidate="txtUniversityID" ErrorMessage="University ID is required.">*</asp:RequiredFieldValidator>
-                            <asp:RegularExpressionValidator ID="revUniversityID" runat="server" ControlToValidate="txtUniversityID" ErrorMessage="University ID must contain exactly 8 digits." ValidationExpression="^\d{8}$">Invalid ID</asp:RegularExpressionValidator>
-                            <asp:TextBox ID="txtUniversityID" runat="server"></asp:TextBox>
+                            <asp:RegularExpressionValidator ID="revUniversityID" runat="server" ControlToValidate="txtUniversityID" ErrorMessage="University ID must contain exactly 8 digits." ValidationExpression="^\d{8}$" style="color: #FF0000">Invalid ID</asp:RegularExpressionValidator>
+                            <asp:RequiredFieldValidator ID="rfvUniversityID" runat="server" ControlToValidate="txtUniversityID" ErrorMessage="University ID is required." style="color: #FF0000">*</asp:RequiredFieldValidator>
+                            <asp:TextBox ID="txtUniversityID" runat="server" style="z-index: 1; left: 63px; top: 2px; position: relative"></asp:TextBox>
                         </td>
                     </tr>
                     <tr>
                         <td class="auto-style3">Email Address:</td>
                         <td>
-                            <asp:RegularExpressionValidator ID="revEmail" runat="server" ControlToValidate="txtEmail" ErrorMessage="Enter a valid email address." ValidationExpression="\w+([-+.']\w+)*@\w+([-.]\w+)*\.\w+([-.]\w+)*" Display="Dynamic">Invalid email</asp:RegularExpressionValidator>
-                            <asp:RequiredFieldValidator ID="rfvEmail" runat="server" ControlToValidate="txtEmail" ErrorMessage="Email address is required.">*</asp:RequiredFieldValidator>
-                            <asp:TextBox ID="txtEmail" runat="server"></asp:TextBox>
+                            <asp:RegularExpressionValidator ID="revEmail" runat="server" ControlToValidate="txtEmail" ErrorMessage="Enter a valid email address." ValidationExpression="\w+([-+.']\w+)*@\w+([-.]\w+)*\.\w+([-.]\w+)*" Display="Dynamic" style="color: #FF0000">Invalid email</asp:RegularExpressionValidator>
+                            <asp:RequiredFieldValidator ID="rfvEmail" runat="server" ControlToValidate="txtEmail" ErrorMessage="Email address is required." style="color: #FF0000; position: relative">*</asp:RequiredFieldValidator>
+                            <asp:TextBox ID="txtEmail" runat="server" style="position: relative; text-align: center; z-index: 1; left: 39px; top: 3px"></asp:TextBox>
                         </td>
                     </tr>
                     <tr>
                         <td class="auto-style3">Faculty:</td>
                         <td>
-                            <asp:RequiredFieldValidator ID="rfvFaculty" runat="server" ControlToValidate="ddlFaculty" ErrorMessage="Please select a faculty." InitialValue="&quot;&quot;">*</asp:RequiredFieldValidator>
+                            <asp:RequiredFieldValidator ID="rfvFaculty" runat="server" ControlToValidate="ddlFaculty" ErrorMessage="Please select a faculty." InitialValue="&quot;&quot;" style="color: #FF0000">*</asp:RequiredFieldValidator>
                             <asp:DropDownList ID="ddlFaculty" runat="server">
-                                <asp:ListItem>Select Faculty</asp:ListItem>
+                                <asp:ListItem Value="&quot;&quot;">Select Faculty</asp:ListItem>
                                 <asp:ListItem>IT</asp:ListItem>
                                 <asp:ListItem>Engineering</asp:ListItem>
                                 <asp:ListItem>Medicine</asp:ListItem>
@@ -76,13 +77,12 @@
                     <tr>
                         <td class="auto-style3">Study Year:</td>
                         <td>
-                            <asp:RequiredFieldValidator ID="rfvStudyYear" runat="server" ControlToValidate="rblStudyYear" ErrorMessage="Please select your study year.">*</asp:RequiredFieldValidator>
+                            <asp:RequiredFieldValidator ID="rfvStudyYear" runat="server" ControlToValidate="rblStudyYear" ErrorMessage="Please select your study year." style="color: #FF0000">*</asp:RequiredFieldValidator>
                             <asp:RadioButtonList ID="rblStudyYear" runat="server" RepeatDirection="Horizontal">
                                 <asp:ListItem Value="1">First</asp:ListItem>
                                 <asp:ListItem Value="2">Second</asp:ListItem>
                                 <asp:ListItem Value="3">Third</asp:ListItem>
                                 <asp:ListItem Value="4">Foruth</asp:ListItem>
-                                <asp:ListItem Value="5">Fifth (or higher)</asp:ListItem>
                             </asp:RadioButtonList>
                         </td>
                     </tr>
@@ -97,7 +97,7 @@
                     <asp:ListItem Value="18">Cloud Computing ( 18 JDs )</asp:ListItem>
                 </asp:CheckBoxList>
                 <asp:CustomValidator ID="cvWorkshops" runat="server" Display="Dynamic" ErrorMessage="Please select at least one workshop." ValidateEmptyText="True">Please select at least one workshop.</asp:CustomValidator>
-                <asp:Label ID="lblSelectedWorkshops" runat="server" Text="No workshops selected."></asp:Label>
+                <asp:Label ID="lblSelectedWorkshops" runat="server" style="z-index: 1; left: 295px; top: 294px; position: relative" Text="No workshops selected."></asp:Label>
                 <asp:Label ID="lblWorkshopTotal" runat="server" Text="Workshop Total: 0 JOD"></asp:Label>
             </asp:WizardStep>
             <asp:WizardStep runat="server" Title="Additional Services">
