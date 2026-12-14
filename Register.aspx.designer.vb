@@ -14,6 +14,15 @@ Option Explicit On
 Partial Public Class Register
 
     '''<summary>
+    '''cvWorkshops control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents cvWorkshops As Global.System.Web.UI.WebControls.CustomValidator
+
+    '''<summary>
     '''Wizard1 control.
     '''</summary>
     '''<remarks>
@@ -147,4 +156,31 @@ Partial Public Class Register
     '''To modify move field declaration from designer file to code-behind file.
     '''</remarks>
     Protected WithEvents cblWorkshops As Global.System.Web.UI.WebControls.CheckBoxList
+
+    '''<summary>
+    '''lblWorkshopTotal control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents lblWorkshopTotal As Global.System.Web.UI.WebControls.Label
+
+    '''<summary>
+    '''lblSelectedWorkshops control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents lblSelectedWorkshops As Global.System.Web.UI.WebControls.Label
+
+    '''<summary>
+    '''CustomValidator1 control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents CustomValidator1 As Global.System.Web.UI.WebControls.CustomValidator
 End Class

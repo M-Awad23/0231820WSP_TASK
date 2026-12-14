@@ -17,7 +17,8 @@
     </style>
 </asp:Content>
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
-    <asp:Wizard ID="Wizard1" runat="server" ActiveStepIndex="0" DisplaySideBar="False" Width="565px">
+    <asp:CustomValidator ID="cvWorkshops" runat="server" Display="Dynamic" ErrorMessage="Please select at least one workshop." ValidateEmptyText="True">Please select at least one workshop.</asp:CustomValidator>
+    <asp:Wizard ID="Wizard1" runat="server" ActiveStepIndex="1" DisplaySideBar="False" Width="565px">
         <WizardSteps>
             <asp:WizardStep runat="server" title="Student Information">
                 Student Information<br />
@@ -92,4 +93,7 @@
     
     </div>
     </div>
+    <asp:Label ID="lblWorkshopTotal" runat="server" Text="Workshop Total: 0 JOD"></asp:Label>
+    <asp:Label ID="lblSelectedWorkshops" runat="server" Text="No workshops selected."></asp:Label>
+    <asp:CustomValidator ID="CustomValidator1" runat="server" ErrorMessage="CustomValidator"></asp:CustomValidator>
 </asp:Content>
