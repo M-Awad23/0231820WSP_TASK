@@ -19,4 +19,46 @@
             End If
         Next
     End Sub
+
+    Protected Sub cblWorkshops_SelectedIndexChanged(
+    sender As Object,
+    e As EventArgs
+) Handles cblWorkshops.SelectedIndexChanged
+
+        UpdateWorkshopSelection()
+
+    End Sub
+
+
+
+
+    Private Sub UpdateWorkshopSelection()
+
+        Dim total As Integer = 0
+        Dim selected As New List(Of String)
+
+        For Each item As ListItem In cblWorkshops.Items
+
+            If item.Selected Then
+
+                Dim price As Integer = item.Value
+
+                total += price
+
+                selected.Add(item.Text.Trim())
+
+            End If
+
+        Next
+
+        lblWorkshopTotal.Text = "Workshop Total: " & total & " JOD"
+
+        If selected.Count > 0 Then
+            lblSelectedWorkshops.Text =
+                String.Join("<br />", selected)
+        Else
+            lblSelectedWorkshops.Text = "No workshops selected."
+        End If
+
+    End Sub
 End Class

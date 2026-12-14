@@ -140,15 +140,6 @@ Partial Public Class Register
     Protected WithEvents rblStudyYear As Global.System.Web.UI.WebControls.RadioButtonList
 
     '''<summary>
-    '''lblWorkshopTotal control.
-    '''</summary>
-    '''<remarks>
-    '''Auto-generated field.
-    '''To modify move field declaration from designer file to code-behind file.
-    '''</remarks>
-    Protected WithEvents lblWorkshopTotal As Global.System.Web.UI.WebControls.Label
-
-    '''<summary>
     '''cblWorkshops control.
     '''</summary>
     '''<remarks>
@@ -174,4 +165,13 @@ Partial Public Class Register
     '''To modify move field declaration from designer file to code-behind file.
     '''</remarks>
     Protected WithEvents lblSelectedWorkshops As Global.System.Web.UI.WebControls.Label
+
+    '''<summary>
+    '''lblWorkshopTotal control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents lblWorkshopTotal As Global.System.Web.UI.WebControls.Label
 End Class
