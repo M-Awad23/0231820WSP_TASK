@@ -17,7 +17,6 @@
     </style>
 </asp:Content>
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
-    <asp:CustomValidator ID="cvWorkshops" runat="server" Display="Dynamic" ErrorMessage="Please select at least one workshop." ValidateEmptyText="True">Please select at least one workshop.</asp:CustomValidator>
     <asp:Wizard ID="Wizard1" runat="server" ActiveStepIndex="1" DisplaySideBar="False" Width="565px">
         <WizardSteps>
             <asp:WizardStep runat="server" title="Student Information">
@@ -76,6 +75,7 @@
                 </table>
             </asp:WizardStep>
             <asp:WizardStep runat="server" title="Workshop Selection">
+                <asp:Label ID="lblWorkshopTotal" runat="server" Text="Workshop Total: 0 JOD"></asp:Label>
                 <asp:CheckBoxList ID="cblWorkshops" runat="server" Height="174px" Width="305px">
                     <asp:ListItem Value="15">Web Development ( 15 JDs)</asp:ListItem>
                     <asp:ListItem Value="12">Database Systems ( 12 JDs )</asp:ListItem>
@@ -83,6 +83,8 @@
                     <asp:ListItem Value="25">Artificial Intelligence ( 25 JDs )</asp:ListItem>
                     <asp:ListItem Value="18">Cloud Computing ( 18 JDs )</asp:ListItem>
                 </asp:CheckBoxList>
+                <asp:CustomValidator ID="cvWorkshops" runat="server" Display="Dynamic" ErrorMessage="Please select at least one workshop." ValidateEmptyText="True">Please select at least one workshop.</asp:CustomValidator>
+                <asp:Label ID="lblSelectedWorkshops" runat="server" Text="No workshops selected."></asp:Label>
             </asp:WizardStep>
             <asp:WizardStep runat="server" Title="Additional Services">
             </asp:WizardStep>
@@ -93,7 +95,4 @@
     
     </div>
     </div>
-    <asp:Label ID="lblWorkshopTotal" runat="server" Text="Workshop Total: 0 JOD"></asp:Label>
-    <asp:Label ID="lblSelectedWorkshops" runat="server" Text="No workshops selected."></asp:Label>
-    <asp:CustomValidator ID="CustomValidator1" runat="server" ErrorMessage="CustomValidator"></asp:CustomValidator>
 </asp:Content>

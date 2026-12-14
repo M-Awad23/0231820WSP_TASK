@@ -10,6 +10,8 @@
     End Sub
 
     Protected Sub cvWorkshops_ServerValidate(source As Object, args As ServerValidateEventArgs) Handles cvWorkshops.ServerValidate
+        args.IsValid = False
+
         For Each item As ListItem In cblWorkshops.Items
             If item.Selected Then
                 args.IsValid = True
